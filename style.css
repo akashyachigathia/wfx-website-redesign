@@ -26,6 +26,10 @@ body {
 }
 
 html {
+  scroll-behavior: smooth;
+}
+
+html {
   font-size: clamp(14px, 1.2vw, 18px);
 }
 
@@ -131,6 +135,24 @@ p {
   font-size: 1rem;
   box-shadow: 0 8px 22px rgba(8, 184, 200, 0.22);
   cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  &:hover {
+    background-color: #079ba9;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(8, 184, 200, 0.35);
+  }
+
+  &:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: 0 4px 10px rgba(8, 184, 200, 0.2);
+  }
+
+  
 }
 
 .orbit-one {
@@ -550,9 +572,13 @@ p {
   padding: 5rem 0 5rem 0;
 }
 
+.Core {
+  scroll-margin-top: 2px;
+}
+
 .why_Choose {
-  margin: 3rem 0rem;
-  padding: 3rem 0rem;
+  margin: 2rem 0rem;
+  padding: 1rem 0rem;
 }
 
 .inner_elements {
@@ -720,14 +746,12 @@ p {
 
 .card_2 {
   background-image:
-    linear-gradient(transparent, rgba(0, 0, 0, 0.8)),
-    url("images/Benetton.jpg");
+    linear-gradient(transparent, rgba(0, 0, 0, 0.8)), url("images/Benetton.jpg");
 }
 
 .card_3 {
   background-image:
-    linear-gradient(transparent, rgba(0, 0, 0, 0.8)),
-    url("images/Spell.jpg");
+    linear-gradient(transparent, rgba(0, 0, 0, 0.8)), url("images/Spell.jpg");
 }
 
 .card_1 img {
@@ -758,17 +782,15 @@ p {
   font-family: Switzer_Regular;
 }
 
-
 .card_text a {
   color: white;
   margin-top: 0.5rem;
-   font-size: 0.8rem;
+  font-size: 0.8rem;
   font-family: Switzer_Regular;
 }
 
-
-.card_text .card_copy_2_3{
-font-size: 10px;
+.card_text .card_copy_2_3 {
+  font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1.5px;
@@ -776,84 +798,76 @@ font-size: 10px;
   font-family: Switzer_Regular;
 }
 
-.card_text .card_copy_h3_2_3{
-font-size: 1.5rem;
+.card_text .card_copy_h3_2_3 {
+  font-size: 1.5rem;
   font-family: Switzer_Regular;
 }
 
-footer{
+footer {
   padding: 72px 0 26px;
-    background: #0b1424;
-    color: #b7c0cb;
+  background: #0b1424;
+  color: #b7c0cb;
 }
 
-.footer-intro p{
+.footer-intro p {
   max-width: 270px;
-margin-top: 1rem;
-text-transform: capitalize;
-    font-size: 16px;
-    line-height: 1.3;
-    color: #647084;
-    font-family: Switzer_Regular, sans-serif;
+  margin-top: 1rem;
+  text-transform: capitalize;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #647084;
+  font-family: Switzer_Regular, sans-serif;
 }
 
-.footer_top{
+.footer_top {
   display: grid;
-    grid-template-columns: 1.45fr repeat(3, 1fr);
-    gap: 55px;
+  grid-template-columns: 1.45fr repeat(3, 1fr);
+  gap: 55px;
 }
 
-.shell{
+.shell {
   width: min(1200px, calc(100% - 44px));
-    margin-inline: auto;
+  margin-inline: auto;
 }
 
-.footer_top>div:not(.footer-intro) {
-display: flex;
-flex-direction: column;
-gap: 11px;
-
+.footer_top > div:not(.footer-intro) {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
 }
 
 .footer_top b {
-    margin-bottom: 7px;
-    color: #fff;
-    font-size: 0.9rem;
+  margin-bottom: 7px;
+  color: #fff;
+  font-size: 0.9rem;
   font-family: Switzer_Regular;
 }
 
 .footer_top a {
-
-    color: #A8B1BD;
-    font-size: 0.8rem;
+  color: #a8b1bd;
+  font-size: 0.8rem;
   font-family: Switzer_Regular;
 }
 
-.footer_bottom{
+.footer_bottom {
   display: flex;
-    justify-content: space-between;
-    margin-top: 55px;
-    padding-top: 22px;
-    border-top: 1px solid rgba(255, 255, 255, .1);
-    font-size: .75rem;
-    color: #778493;
+  justify-content: space-between;
+  margin-top: 55px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.75rem;
+  color: #778493;
 }
 
-.footer_bottom span{
-font-family: Switzer_Regular;
-font-size: .70rem;
+.footer_bottom span {
+  font-family: Switzer_Regular;
+  font-size: 0.7rem;
 }
 
 .shell {
-    width: min(1200px, calc(100% - 44px));
-    margin-inline: auto;
+  width: min(1200px, calc(100% - 44px));
+  margin-inline: auto;
 }
-
-
-
-
-
-
 
 /* --------------------------------card section capability-grid */
 @media (max-width: 767px) {
@@ -1037,8 +1051,6 @@ html.dn-modal-open .logo-track {
   animation-play-state: paused;
 }
 
-
-
 @media (max-width: 600px) {
   .dn-toolbar {
     align-items: stretch;
@@ -1057,7 +1069,6 @@ html.dn-modal-open .logo-track {
     animation: none;
   }
 }
-
 
 /* start number section */
 
@@ -1116,9 +1127,7 @@ html.dn-modal-open .logo-track {
   }
 }
 
-
 /* End number section */
-
 
 /* customer story section Media */
 /* Tablet */
@@ -1217,9 +1226,7 @@ html.dn-modal-open .logo-track {
   }
 }
 
-
 /* customer story End  */
-
 
 /* icon section Media */
 
@@ -1256,12 +1263,10 @@ html.dn-modal-open .logo-track {
     padding: 24px 0;
   }
 
-
   .why_Choose .choose-icon .icon:nth-child(n + 3) {
     border-top: 1px solid #e1e6ea;
   }
 }
-
 
 @media (max-width: 600px) {
   .why_Choose {
@@ -1288,7 +1293,6 @@ html.dn-modal-open .logo-track {
     grid-template-columns: 1fr;
   }
 
-
   .why_Choose .choose-icon .icon:nth-child(n + 2) {
     border-top: 1px solid #e1e6ea;
   }
@@ -1299,7 +1303,6 @@ html.dn-modal-open .logo-track {
 }
 
 /* Media Q footer start */
-
 
 /* Tablet */
 @media (max-width: 1024px) {
